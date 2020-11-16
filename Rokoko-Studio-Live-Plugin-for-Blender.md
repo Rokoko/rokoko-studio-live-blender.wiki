@@ -26,11 +26,9 @@ Check out this video guide on how to use the plugin: https://www.youtube.com/wat
 
 First, uninstall any previous versions of the Rokoko Blender Plugin.
 
-Download the beta version here: 
-https://github.com/RokokoElectronics/rokoko-studio-live-blender/archive/beta.zip
+Download the beta version [here](https://github.com/RokokoElectronics/rokoko-studio-live-blender/archive/beta.zip).
 
-Here is a guide to install a plugin into Blender: 
-https://rokoko.freshdesk.com/support/solutions/articles/47001110852-installing-the-rokoko-live-plugin-in-blender#installing-the-rokoko-live-plugin-in-blender-0-0
+Here is a guide to [install the plugin into Blender](https://rokoko.freshdesk.com/support/solutions/articles/47001110852-installing-the-rokoko-live-plugin-in-blender#installing-the-rokoko-live-plugin-in-blender-0-0).
 
 ## Getting Started for Streaming
 
