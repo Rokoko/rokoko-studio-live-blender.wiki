@@ -18,6 +18,8 @@ This plugin lets you stream your animation data from Rokoko Studio directly into
 - Control Rokoko Studio from within Blender
 - Easily retarget motion-capture animations
  
+Check out this video guide on how to use the plugin: https://www.youtube.com/watch?v=HitTDDCfhJg
+
 ---
 
 ## Installing the plugin
